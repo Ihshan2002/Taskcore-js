@@ -4,17 +4,55 @@
     font-family: 'Poppins', sans-serif;
     box-sizing: border-box;
 }
+
 .container{
     width:100%;
     min-height:100vh;
     background:linear-gradient(135deg,#153677,#4e085f);
     padding:10px;
 }
-.todo-app h2{
+
+/* FIX: Apply these styles to the whole app container, not the h2 */
+.todo-app {
     width:100%;
     max-width:540px;
     background:#fff;
     margin:100px auto 20px;
     padding:40px 30px 70px;
     border-radius:10px;
+}
+
+/* Optional: Add a little space under the heading */
+.todo-app h2 {
+    margin-bottom: 20px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#edeef0; 
+    border-radius:30px;
+    padding-left:20px;
+    margin-bottom:25px;
+}
+
+input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:10px ;
+    font-weight:14px; /* Note: font-weight should usually be bold/normal or a number like 400. You might mean font-size: 14px; */
+} 
+
+button{
+    background:#ff5945;
+    color:#fff;
+    border:none;
+    outline:none;
+    padding:16px 50px;
+    font-size:16px;
+    border-radius:40px;
+    cursor:pointer;
 }
